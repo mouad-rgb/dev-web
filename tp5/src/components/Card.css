@@ -1,0 +1,31 @@
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 12px;
+}
+
+.card {
+  background: rgba(30, 30, 30, 0.9);
+  color: white;
+  border: 2px solid #c24e4e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card:hover{
+  border-color: #c24e4e;
+  box-shadow: 2px 2px 20px #c24e4e;
+  transition: 0.5s
+}
+
+.card img {
+  display: block;
+  width: 100%;
+}
+
+.card h3 {
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 14px;
+}
