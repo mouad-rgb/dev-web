@@ -1,0 +1,58 @@
+select {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 40px 12px 14px;
+  font-size: 16px;
+  color: white;
+  background: rgba(30, 30, 30, 0.9);
+  border: 2px solid #000000;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='white' stroke-width='2'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+select:hover {
+  border-color: #c24e4e;
+  box-shadow: 2px 2px 20px #c24e4e;
+  transition: 0.5s
+
+}
+
+
+select option {
+  background-color: #000000;
+  color: white;
+}
+
+.card {
+ margin: 10px auto;
+  border: 2px solid #030303;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: fit-content;
+  width: 300px;
+  background: rgba(30, 30, 30, 0.9);
+  color: white;
+
+}
+
+.card:hover{
+    box-shadow: 2px 2px 20px #c24e4e;
+    transition: 0.5s
+;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+}
+
+.card h1,
+.card p {
+  padding: 0 12px;
+}
