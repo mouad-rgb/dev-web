@@ -1,4 +1,4 @@
-import React, {useEffect,useState} from 'react'
+import { useEffect, useState } from 'react'
 import './Card.css'
 
 function MovieApi() {
@@ -10,9 +10,9 @@ function MovieApi() {
     useEffect(() => {
         const fetchMovies = async () => {
             try {
-                const response = await fetch(`https://api.themoviedb.org/3/movie/popular?api_key=${import.meta.env.VITE_TMDB_API_KEY}`);
+                const response = await fetch(`https://api.themoviedb.org/3/movie/popular?api_key=${import.meta.env.VITE_TMDB_API_KEY}&language=fr-FR`);
                 if (!response.ok) {
-                    throw new Error('Network response was not ok');
+                    throw new Error(`Erreur ${response.status}`);
                 }
                 const data = await response.json();
                 setMovies(data.results);
