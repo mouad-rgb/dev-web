@@ -1,84 +1,92 @@
 # dev-web
 
-Travaux pratiques (TP) du cours de développement web : HTML, CSS, JavaScript, Bootstrap et React.
+Dépôt regroupant mes travaux pratiques (TP) du cours de développement web. Il suit une progression : d'abord le JavaScript et la manipulation du DOM sur des pages statiques, puis une mise en page avec Bootstrap, et enfin des applications React qui consomment une API.
+
+## À propos du projet
+
+L'objectif est d'apprendre à construire des interfaces web de plus en plus complètes :
+
+- **JavaScript et DOM** : lire des champs de formulaire, réagir aux clics, afficher des résultats, valider des saisies.
+- **Mise en page** : créer un site responsive avec HTML, CSS et Bootstrap.
+- **React** : découper une interface en composants, gérer l'état avec `useState`, récupérer des données avec `useEffect` et `fetch`, et gérer les cas de chargement et d'erreur.
 
 ## Contenu
 
-| Dossier | Sujet | Technologies |
-| --- | --- | --- |
-| `tp1/` | Bases de JavaScript : QCM, validation d'e-mail, tri de liste (ex1 à ex4) | HTML, CSS, JavaScript |
-| `tp2/` | DOM et événements : 15 exercices, dont une calculatrice (ex4) | HTML, CSS, JavaScript |
-| `colle/` | Site thématique Riot Games avec un formulaire de connexion et une page de profil | HTML, CSS, Bootstrap, JavaScript |
-| `tp4/` | Sélecteur de films : choisir un film populaire dans une liste déroulante pour afficher son affiche et son synopsis | React, Vite, API TMDB |
-| `tp5/` | « Hall of Movies » : grille de films populaires avec affiches et titres (en français) | React, Vite, API TMDB |
+### TP1 — Bases de JavaScript
 
-## Lancer TP1, TP2 et colle
+- **ex1** : QCM « Test sur HTML et CSS » avec correction des réponses.
+- **ex2** : vérification d'une adresse e-mail (un seul `@`, caractères avant `@`, un point après `@`).
+- **ex3** : tri d'une liste de nombres par ordre croissant.
+- **ex4** : « Somme des temps » : additionne trois durées (heures, minutes, secondes) et affiche le total en jours, heures, minutes et secondes.
 
-Ce sont des pages statiques, aucune installation n'est nécessaire. Ouvrez le fichier `.html` de l'exercice dans votre navigateur :
+### TP2 — DOM et événements
 
-- `tp1/exN/exN.html` (et `tp1/ex1/ex1.html` pour le QCM)
+Quinze exercices sur la manipulation de la page : affichage de texte, calculatrice (ex4), fenêtre modale de notification (ex10), filtrage d'éléments (ex11), mini-pages et petits composants interactifs.
+
+### Colle — Site Riot Games
+
+Site thématique sur Riot Games (League of Legends, Valorant) construit avec Bootstrap : barre de navigation, sections d'images, formulaire de connexion et page de profil. Le nom d'utilisateur saisi est mémorisé dans le navigateur puis affiché sur la page de profil.
+
+### TP4 — Sélecteur de films (React)
+
+Une liste déroulante contient les films populaires de TMDB. Quand on choisit un film, une carte affiche son affiche, son titre et son synopsis.
+Notions utilisées : `useState`, `useEffect`, `fetch`, rendu conditionnel, gestion du chargement et des erreurs.
+
+### TP5 — « Hall of Movies » (React)
+
+Une grille responsive affiche tous les films populaires de TMDB, en français, avec leur affiche et leur titre. Les cartes ont un effet au survol.
+Notions utilisées : `map` avec `key`, CSS Grid, paramètre `language=fr-FR` de l'API.
+
+## Technologies
+
+HTML5, CSS3, JavaScript, Bootstrap 5, React 19, Vite, ESLint, API TMDB.
+
+## Lancer les projets
+
+### TP1, TP2 et colle
+
+Pages statiques : ouvrez simplement le fichier `.html` dans votre navigateur.
+
+- `tp1/exN/exN.html`
 - `tp2/exN/exN.html`
-- `colle/assets/index.html` (page de profil : `colle/assets/profile.html`)
+- `colle/assets/index.html`
 
-## Lancer TP4 et TP5 (React + Vite)
+### TP4 et TP5
 
-### Prérequis
-
-- [Node.js](https://nodejs.org/) 20 ou plus récent, avec npm
-- Un compte [TMDB](https://www.themoviedb.org/) gratuit et une clé d'API (Paramètres, puis API)
-
-### Installation
-
-Depuis la racine du dépôt, placez-vous dans le TP à lancer (`tp4` ou `tp5`) :
+Prérequis : [Node.js](https://nodejs.org/) 20 ou plus récent, et une clé d'API gratuite sur [TMDB](https://www.themoviedb.org/) (Paramètres, puis API).
 
 ```bash
-cd tp4
+cd tp4        # ou tp5
 npm install
+cp .env.example .env
 ```
 
-### Clé d'API
+Ouvrez ensuite `.env` et mettez votre clé, sans guillemets :
 
-Les deux TP lisent la clé TMDB depuis une variable d'environnement. La clé n'est **jamais versionnée** : `.env` est listé dans `.gitignore`.
+```
+VITE_TMDB_API_KEY=votre_cle_ici
+```
 
-1. Copiez le fichier d'exemple :
-   ```bash
-   cp .env.example .env
-   ```
-   (Sous Windows sans shell Unix, copiez le fichier et renommez-le `.env` à la main.)
-2. Ouvrez `.env` et remplacez la valeur par votre propre clé :
-   ```
-   VITE_TMDB_API_KEY=votre_cle_ici
-   ```
-   Sans guillemets, et sans espace autour du `=`.
-
-> Ne mettez jamais votre vraie clé dans `.env.example`, dans ce README, ni dans aucun fichier envoyé sur Git.
-
-### Démarrer l'application
+Puis lancez l'application :
 
 ```bash
 npm run dev
 ```
 
-Ouvrez ensuite l'adresse locale affichée dans le terminal (en général `http://localhost:5173`).
-Si vous modifiez `.env`, arrêtez le serveur et relancez `npm run dev` : Vite ne lit ce fichier qu'au démarrage.
+Ouvrez l'adresse affichée dans le terminal (en général `http://localhost:5173`). Si vous modifiez `.env`, relancez `npm run dev`.
 
-### Autres commandes
+La clé n'est jamais envoyée sur Git : `.env` est dans `.gitignore`. Chaque TP a son propre `.env`.
 
-| Commande | Rôle |
-| --- | --- |
-| `npm run build` | Build de production dans `dist/` |
-| `npm run preview` | Sert localement le build de production |
-| `npm run lint` | Lance ESLint |
+Autres commandes : `npm run build` (build de production), `npm run preview`, `npm run lint`.
 
 ### Dépannage
 
-- **La page affiche « Error: ... »** : vérifiez que `.env` existe dans le dossier du TP (`tp4/` ou `tp5/`), que la clé est correcte et que vous avez relancé `npm run dev` après l'avoir créé. Une erreur 401 signifie que TMDB a refusé la clé.
-- **« Loading... » ne disparaît jamais** : vérifiez votre connexion internet et la console du navigateur (F12).
-- **Chaque TP a son propre `.env`** : si vous lancez les deux, créez le fichier dans les deux dossiers.
+- **« Error: ... » à l'écran** : vérifiez que `.env` existe dans le dossier du TP, que la clé est correcte et que le serveur a été relancé. Une erreur 401 signifie que la clé est refusée.
+- **« Loading... » qui ne disparaît pas** : vérifiez votre connexion et la console du navigateur (F12).
 
 ## Source des données
 
-Les données et affiches des films proviennent de [The Movie Database (TMDB)](https://www.themoviedb.org/). Ce projet utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.
+Données et affiches fournies par [The Movie Database (TMDB)](https://www.themoviedb.org/). Ce projet utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.
 
 ## Auteur
 
