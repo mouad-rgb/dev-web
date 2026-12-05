@@ -10,32 +10,193 @@ L'objectif est d'apprendre à construire des interfaces web de plus en plus comp
 - **Mise en page** : créer un site responsive avec HTML, CSS et Bootstrap.
 - **React** : découper une interface en composants, gérer l'état avec `useState`, récupérer des données avec `useEffect` et `fetch`, et gérer les cas de chargement et d'erreur.
 
-## Contenu
+## Sommaire
 
-### TP1 — Bases de JavaScript
+- [TP1 : bases de JavaScript](#tp1--bases-de-javascript)
+- [TP2 : DOM et événements](#tp2--dom-et-événements)
+- [Colle : site Riot Games](#colle--site-riot-games)
+- [TP4 : sélecteur de films (React)](#tp4--sélecteur-de-films-react)
+- [TP5 : Hall of Movies (React)](#tp5--hall-of-movies-react)
+- [Technologies](#technologies)
+- [Lancer les projets](#lancer-les-projets)
 
-- **ex1** : QCM « Test sur HTML et CSS » avec correction des réponses.
-- **ex2** : vérification d'une adresse e-mail (un seul `@`, caractères avant `@`, un point après `@`).
-- **ex3** : tri d'une liste de nombres par ordre croissant.
-- **ex4** : « Somme des temps » : additionne trois durées (heures, minutes, secondes) et affiche le total en jours, heures, minutes et secondes.
+---
 
-### TP2 — DOM et événements
+## TP1 : bases de JavaScript
 
-Quinze exercices sur la manipulation de la page : affichage de texte, calculatrice (ex4), fenêtre modale de notification (ex10), filtrage d'éléments (ex11), mini-pages et petits composants interactifs.
+### Exercice 1 : QCM « Test sur HTML et CSS »
 
-### Colle — Site Riot Games
+Questions à choix multiple et à choix simple. Trois boutons : réinitialiser les réponses, afficher le corrigé, afficher le résultat.
 
-Site thématique sur Riot Games (League of Legends, Valorant) construit avec Bootstrap : barre de navigation, sections d'images, formulaire de connexion et page de profil. Le nom d'utilisateur saisi est mémorisé dans le navigateur puis affiché sur la page de profil.
+![TP1 ex1](screenshots/tp1-ex1.png)
 
-### TP4 — Sélecteur de films (React)
+Après un clic sur « Afficher le corrigé » :
+
+![TP1 ex1, corrigé](screenshots/tp1-ex1-corrige.png)
+
+### Exercice 2 : vérification d'une adresse e-mail
+
+Vérifie qu'il y a un seul `@`, au moins un chiffre et une lettre avant le `@`, et un point après le `@`.
+
+![TP1 ex2](screenshots/tp1-ex2.png)
+
+Avec une adresse valide :
+
+![TP1 ex2, résultat](screenshots/tp1-ex2-resultat.png)
+
+### Exercice 3 : tri d'une liste
+
+Trie la liste `[5, 6, 9, 1, 7, 3, 5]` par ordre croissant. Le résultat est écrit dans la console du navigateur (la page elle-même reste vide).
+
+![TP1 ex3, console](screenshots/tp1-ex3.png)
+
+### Exercice 4 : somme des temps
+
+Additionne trois durées (heures, minutes, secondes) et affiche le total en jours, heures, minutes et secondes.
+
+![TP1 ex4](screenshots/tp1-ex4.png)
+
+Exemple : 1 h 45 min 30 s + 2 h 30 min 45 s + 20 h 50 min 50 s = 1 jour 1 h 7 min 5 s.
+
+![TP1 ex4, résultat](screenshots/tp1-ex4-resultat.png)
+
+---
+
+## TP2 : DOM et événements
+
+### Exercice 1 : changer la couleur d'un texte
+
+Un titre, une phrase et un bouton qui change la couleur du texte en rouge.
+
+![TP2 ex1](screenshots/tp2-ex1.png)
+
+### Exercice 2 : afficher et masquer
+
+Deux boutons, « afficher » et « masquer ».
+
+![TP2 ex2](screenshots/tp2-ex2.png)
+
+### Exercice 3 : formulaire
+
+Un formulaire avec un nom, un e-mail et un bouton « soumettre ».
+
+![TP2 ex3](screenshots/tp2-ex3.png)
+
+### Exercice 4 : calculatrice
+
+Calculatrice avec les quatre opérations, effacement et retour arrière.
+
+![TP2 ex4](screenshots/tp2-ex4.png)
+
+Exemple : `7 * 8 =` donne 56.
+
+![TP2 ex4, résultat](screenshots/tp2-ex4-resultat.png)
+
+### Exercice 5 : carrousel d'images
+
+Un dé affiché sous forme d'images, avec des flèches pour passer à l'image précédente ou suivante.
+
+![TP2 ex5](screenshots/tp2-ex5.png)
+
+### Exercice 6 : menu déroulant
+
+Un bouton « Mon menu » qui déroule une liste.
+
+![TP2 ex6](screenshots/tp2-ex6.png)
+
+### Exercice 7 : chronomètre
+
+Affiche le temps écoulé en secondes.
+
+![TP2 ex7](screenshots/tp2-ex7.png)
+
+### Exercice 8 : survol
+
+Un carré qui réagit au passage de la souris.
+
+![TP2 ex8](screenshots/tp2-ex8.png)
+
+### Exercice 9 : ajout d'éléments
+
+Un champ de saisie et un bouton « Ajouter ».
+
+![TP2 ex9](screenshots/tp2-ex9.png)
+
+### Exercice 10 : fenêtre modale
+
+Un bouton « Ouvrir » qui affiche une notification dans une fenêtre modale.
+
+![TP2 ex10](screenshots/tp2-ex10.png)
+
+### Exercice 11 : filtrage
+
+Un champ de recherche qui filtre une liste de produits.
+
+![TP2 ex11](screenshots/tp2-ex11.png)
+
+### Exercice 12 : mise en page responsive
+
+Affiche la largeur de la fenêtre. Une publicité n'est visible que sur grand écran.
+
+![TP2 ex12](screenshots/tp2-ex12.png)
+
+### Exercice 13 : barre de progression
+
+Une barre qui se remplit après un clic sur « Démarrer ».
+
+![TP2 ex13](screenshots/tp2-ex13.png)
+
+### Exercice 14 : glisser-déposer
+
+Des éléments à déplacer d'une zone à l'autre.
+
+![TP2 ex14](screenshots/tp2-ex14.png)
+
+### Exercice 15 : changement de thème
+
+Un bouton « Changer de thème ».
+
+![TP2 ex15](screenshots/tp2-ex15.png)
+
+---
+
+## Colle : site Riot Games
+
+Site thématique sur Riot Games (League of Legends, Valorant) construit avec Bootstrap : barre de navigation, actualités, liste des jeux, section recrutement, pied de page, formulaire de connexion et page de profil.
+
+Page d'accueil :
+
+![Colle, accueil](screenshots/colle-index.jpg)
+
+Fenêtre de connexion (« Se connecter ») :
+
+![Colle, connexion](screenshots/colle-login.png)
+
+Page de profil : le nom d'utilisateur saisi est mémorisé dans le navigateur puis affiché ici.
+
+![Colle, profil](screenshots/colle-profile.png)
+
+---
+
+## TP4 : sélecteur de films (React)
 
 Une liste déroulante contient les films populaires de TMDB. Quand on choisit un film, une carte affiche son affiche, son titre et son synopsis.
 Notions utilisées : `useState`, `useEffect`, `fetch`, rendu conditionnel, gestion du chargement et des erreurs.
 
-### TP5 — « Hall of Movies » (React)
+![TP4, accueil](screenshots/tp4-accueil.png)
+
+![TP4, film sélectionné](screenshots/tp4-film.png)
+
+---
+
+## TP5 : Hall of Movies (React)
 
 Une grille responsive affiche tous les films populaires de TMDB, en français, avec leur affiche et leur titre. Les cartes ont un effet au survol.
 Notions utilisées : `map` avec `key`, CSS Grid, paramètre `language=fr-FR` de l'API.
+
+![TP5, grille](screenshots/tp5-grille.png)
+
+---
 
 ## Technologies
 
