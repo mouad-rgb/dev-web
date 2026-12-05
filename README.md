@@ -34,6 +34,10 @@ Après un clic sur « Afficher le corrigé » :
 
 ![TP1 ex1, corrigé](screenshots/tp1-ex1-corrige.png)
 
+Après un clic sur « Afficher le résultat » : une fenêtre indique pour chaque question si la réponse est correcte, puis le score sur 5 (ici 0/5, car aucune réponse n'a été cochée).
+
+![TP1 ex1, résultat](screenshots/tp1-ex1-resultat.png)
+
 ### Exercice 2 : vérification d'une adresse e-mail
 
 Vérifie qu'il y a un seul `@`, au moins un chiffre et une lettre avant le `@`, et un point après le `@`.
@@ -75,6 +79,10 @@ Un titre, une phrase et un bouton qui change la couleur du texte en rouge.
 Deux boutons, « afficher » et « masquer ».
 
 ![TP2 ex2](screenshots/tp2-ex2.png)
+
+Après un clic sur « afficher », le texte « ce text peut s'afficher ou se masquer » apparaît. Le bouton « masquer » le fait disparaître.
+
+![TP2 ex2, texte affiché](screenshots/tp2-ex2-afficher.png)
 
 ### Exercice 3 : formulaire
 
@@ -210,7 +218,7 @@ Pages statiques : ouvrez simplement le fichier `.html` dans votre navigateur.
 
 - `tp1/exN/exN.html`
 - `tp2/exN/exN.html`
-- `colle/assets/index.html`
+- `colle(tp1 et tp2)/assets/index.html`
 
 ### TP4 et TP5
 
