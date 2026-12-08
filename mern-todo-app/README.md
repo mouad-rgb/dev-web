@@ -26,7 +26,7 @@ This project was built to understand how the four MERN tools work together, and 
 
 | Tasks (light) | Tasks (dark) |
 |---|---|
-| ![Tasks](screenshots/todos.png) | ![Dark theme](screenshots/todos-dark.png) |
+| ![Tasks](screenshots/todos.png) | ![Light theme](screenshots/todos-dark.png) |
 
 Profile menu:
 
