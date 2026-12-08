@@ -17,6 +17,7 @@ L'objectif est d'apprendre à construire des interfaces web de plus en plus comp
 - [Colle : site Riot Games](#colle--site-riot-games)
 - [TP4 : sélecteur de films (React)](#tp4--sélecteur-de-films-react)
 - [TP5 : Hall of Movies (React)](#tp5--hall-of-movies-react)
+- [Projet : To-Do App (MERN)](#projet--to-do-app-mern)
 - [Technologies](#technologies)
 - [Lancer les projets](#lancer-les-projets)
 
