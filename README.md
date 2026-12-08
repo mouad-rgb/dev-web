@@ -206,10 +206,17 @@ Notions utilisées : `map` avec `key`, CSS Grid, paramètre `language=fr-FR` de 
 ![TP5, grille](screenshots/tp5-grille.png)
 
 ---
+## Projet : To-Do App (MERN)
+
+Application full-stack de gestion de tâches (React, Node.js, Express, MongoDB Atlas, JWT).
+
+Le projet complet se trouve dans le dossier [`tps/mern-todo-app`](tps/mern-todo-app). Vous y trouverez un `README.md` avec les fonctionnalités et les instructions pour le lancer.
+
+---
 
 ## Technologies
 
-HTML5, CSS3, JavaScript, Bootstrap 5, React 19, Vite, ESLint, API TMDB.
+HTML5, CSS3, JavaScript, Bootstrap 5, React 19, Vite, ESLint, API TMDB, Node.js, Express, MongoDB Atlas.
 
 ## Lancer les projets
 
