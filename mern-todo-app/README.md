@@ -24,9 +24,9 @@ This project was built to understand how the four MERN tools work together, and 
 |---|---|
 | ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
 
-| Tasks (light) | Tasks (dark) |
+| Tasks (dark) | Tasks (light) |
 |---|---|
-| ![Tasks](screenshots/todos.png) | ![Light theme](screenshots/todos-dark.png) |
+| ![Tasks](screenshots/todos.png) | ![Light theme](screenshots/todos-light.png) |
 
 Profile menu:
 
