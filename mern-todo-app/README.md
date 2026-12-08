@@ -135,6 +135,10 @@ A JWT has three parts: header, payload and signature. The payload is only encode
 
 Status codes used: **401** when no token is sent, **403** when the token is invalid or expired.
 
+Example: a request to a protected route without a token is refused with a 401.
+
+![401 Unauthorized without a token](screenshots/protected-route.png)
+
 ### Authorization: protecting each user's data
 
 Authentication answers "who are you?", authorization answers "what may you touch?". Every task query filters by the identity taken from the **verified token**, never from the request body:
